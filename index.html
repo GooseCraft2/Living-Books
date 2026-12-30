@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Живые книги Сергея Матросова</title>
+  <meta name="description" content="Прочитайте отрывок из живой книги Сергея Матросова. Три сцены на берегу озера с иллюстрациями, звуком и субтитрами.">
+  <meta name="theme-color" content="#F7F5F0">
+  <link rel="icon" href="assets/book.svg">
+  <link rel="preload" href="assets/playfair-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/playfair-display-cyrillic-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.5 3.8q0-2 1.8-1L21 11q1.6 1 0 2L7.3 21.2q-1.8 1-1.8-1Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+  <symbol id="vol" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2Zm14 0 6 6m-6 0 6-6"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+  <symbol id="cc" viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="16" rx="2"/><path d="M10 10a2.3 2.3 0 0 0-4 1.5v1a2.3 2.3 0 0 0 4 1.5m8-4a2.3 2.3 0 0 0-4 1.5v1a2.3 2.3 0 0 0 4 1.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+</svg>
+<header id="about">
+  <div class="top wrap">
+    <a class="brand" href="#about"><img src="assets/book.svg" width="49" height="41" alt="">Живые книги</a>
+    <nav id="menu" aria-label="Основное меню">
+      <a href="#about" aria-current="location">О проекте</a>
+      <a href="#reader">Живая книга</a>
+      <a href="#books">Электронные книги</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <a class="write btn outline" href="#contact"><svg><use href="#mail"/></svg>Написать автору</a>
+    <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <h1 id="title">Живые книги <em>Сергея Матросова</em></h1>
+    <p class="slogan">Читай, смотри, слушай, наслаждайся</p>
+    <div class="player" id="trailer" role="group" aria-label="Трейлер проекта">
+      <video playsinline muted preload="none" poster="assets/trailer.webp" src="assets/trailer.mp4" aria-label="Трейлер. Книга и фонарь на берегу туманного озера"></video>
+      <span class="film-text" aria-hidden="true"></span>
+      <button class="start" aria-label="Смотреть трейлер"><span class="circle"><svg><use href="#play"/></svg></span><span class="start-text">Смотреть трейлер</span></button>
+      <div class="controls">
+        <button class="play" aria-label="Воспроизвести"><svg><use href="#play"/></svg></button>
+        <span class="time"><span>0:00</span> <b>/</b> 0:30</span>
+        <input type="range" min="0" max="30" step="0.1" value="0" aria-label="Перемотка трейлера">
+        <button class="sound" aria-label="Включить звук"><svg><use href="#mute"/></svg></button>
+        <button class="fullscreen" aria-label="Во весь экран"><svg><use href="#expand"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block" id="reader">
+    <h2>Живая книга</h2>
+    <div class="reading">
+      <div class="player" id="scene" role="group" aria-label="Видеосцена">
+        <video playsinline muted loop preload="none" poster="assets/scene1.webp" src="assets/scene1.mp4" aria-label="Лодка на озере"></video>
+        <span class="caption"></span>
+        <div class="controls">
+          <button class="play" aria-label="Воспроизвести"><svg><use href="#play"/></svg></button>
+          <button class="sound" aria-label="Включить звуки озера"><svg><use href="#mute"/></svg><span>Звуки озера</span></button>
+          <button class="subtitles" aria-label="Субтитры" aria-pressed="true"><svg><use href="#cc"/></svg></button>
+          <button class="fullscreen" aria-label="Во весь экран"><svg><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <article>
+        <div class="tabs" role="group" aria-label="Выбор сцены">
+          <button aria-pressed="true">Сцена 1</button><button aria-pressed="false">Сцена 2</button><button aria-pressed="false">Сцена 3</button>
+        </div>
+        <div aria-live="polite" id="chapter"></div>
+      </article>
+    </div>
+  </section>
+  <section class="block" id="books">
+    <div class="wrap">
+      <h2>Электронные книги</h2>
+      <div class="three catalog"></div>
+    </div>
+  </section>
+  <section class="block" id="faq">
+    <h2>Вопрос — ответ</h2>
+    <details name="faq"><summary>Что такое живая книга?</summary><p>Это книга с короткими видеосценами и звуками места, где происходит действие. Вы сами выбираете сцену и читаете в своём темпе. Звук и субтитры можно отключить в плеере.</p></details>
+    <details name="faq"><summary>Можно ли читать с телефона?</summary><p>Да. Откройте раздел «Живая книга» в браузере телефона. Сцена появится над текстом главы. Для просмотра на весь экран нажмите на значок в правом нижнем углу плеера.</p></details>
+    <details name="faq"><summary>В каком формате доступны электронные книги?</summary><p>В примере заказа можно выбрать EPUB для приложений и электронных читалок или PDF для просмотра с сохранением вёрстки. Видео и звуки доступны отдельно на этой странице.</p></details>
+    <details name="faq"><summary>Как купить книгу?</summary><p>Нажмите «Купить» под обложкой, выберите формат и укажите электронную почту. В прототипе можно пройти все шаги оформления. Деньги не списываются, файлы и письма не отправляются.</p></details>
+  </section>
+  <section class="wrap block" id="reviews">
+    <h2>Отзывы читателей</h2>
+    <p class="note">Примеры отзывов для прототипа</p>
+    <div class="three reviews">
+      <figure>
+        <blockquote>«Сначала думал, что видео будет отвлекать от текста, но нет — читаешь в своём темпе, а картинка и звук просто задают настроение. Очень необычный опыт».</blockquote>
+        <figcaption>Михаил, прочитал «Тихую воду»</figcaption>
+      </figure>
+      <figure>
+        <blockquote>«Удобно, что звук можно выключить в один клик, если читаешь в транспорте. Но вечером дома в наушниках погружение совсем другое».</blockquote>
+        <figcaption>Анна, читательница</figcaption>
+      </figure>
+      <figure>
+        <blockquote>«Наконец-то нормальный шрифт и тёплый фон, от которого не устают глаза. Проглотил первую главу за десять минут, жду продолжения».</blockquote>
+        <figcaption>Дмитрий, читатель</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="block" id="contact">
+    <h2>Задать вопрос автору</h2>
+    <form id="question">
+      <label>Ваше имя<input name="name" required autocomplete="name" maxlength="80" pattern=".*\S.*"></label>
+      <label>Электронная почта<input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+      <label class="wide">Вопрос<textarea name="message" rows="4" maxlength="2000" required></textarea></label>
+      <div class="wide">
+        <button class="btn" type="submit">Отправить вопрос</button>
+        <p class="note" role="status"></p>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="wrap">
+  <div class="footer-brand">
+    <a class="brand" href="#about"><img src="assets/book.svg" width="40" height="36" alt="">Живые книги</a>
+    <span>© Сергей Матросов, 2026</span>
+  </div>
+  <nav aria-label="Навигация в подвале">
+    <a href="#about">О проекте</a>
+    <a href="#reader">Живая книга</a>
+    <a href="#books">Электронные книги</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#reviews">Отзывы</a>
+  </nav>
+  <a class="btn outline" href="#about">Наверх</a>
+</footer>
+<dialog aria-labelledby="order-title">
+  <button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+  <h2 id="order-title">Оформление заказа</h2>
+  <form id="order">
+    <div class="summary"><strong></strong><span></span></div>
+    <fieldset><legend>Формат книги</legend><label><input type="radio" name="format" value="EPUB" checked>EPUB</label><label><input type="radio" name="format" value="PDF">PDF</label></fieldset>
+    <label>Электронная почта<input type="email" name="email" required placeholder="name@example.ru" autocomplete="email" maxlength="200"></label>
+    <button class="btn" type="submit">Подтвердить заказ</button>
+    <p class="note">Демоверсия. Оплаты и отправки книги не будет.</p>
+  </form>
+  <div id="confirmation" hidden><p></p><button class="btn">Вернуться к книгам</button></div>
+</dialog>
+</body>
+</html>
